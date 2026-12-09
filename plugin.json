@@ -3,23 +3,47 @@
   "TriggerKeywords": [
     "*"
   ],
-  "Name": "Wox.Plugin.Selection.Sum",
-  "Description": "Sum selected numbers",
+  "Name": "i18n:plugin_name",
+  "Description": "i18n:plugin_description",
   "Author": "Wox-Launcher",
-  "Version": "0.0.2",
-  "MinWoxVersion": "2.0.0",
-  "Runtime": "nodejs",
+  "Version": "1.0.0",
+  "MinWoxVersion": "2.5.2",
+  "Runtime": "WASM",
   "Website": "https://github.com/Wox-launcher/Wox.Plugin.Selection.Sum",
-  "Entry": "index.js",
+  "Entry": "wox_plugin_selection_sum.wasm",
   "Icon": "relative:images/app.png",
   "SupportedOS": [
     "windows",
     "linux",
     "darwin"
   ],
+  "Lifecycle": {
+    "Mode": "on_demand"
+  },
+  "Permissions": {
+    "Capabilities": [
+      "clipboard_write"
+    ]
+  },
   "Features": [
     {
-      "name": "querySelection"
+      "Name": "querySelection"
     }
-  ]
+  ],
+  "I18n": {
+    "en_US": {
+      "plugin_name": "Sum Selection Numbers",
+      "plugin_description": "Sum selected numbers",
+      "result_subtitle": "Sum of {count} selected numbers",
+      "action_copy": "Copy Sum",
+      "copied_toast": "Copied sum result: {sum}"
+    },
+    "zh_CN": {
+      "plugin_name": "选中数字求和",
+      "plugin_description": "对选中的数字求和",
+      "result_subtitle": "共 {count} 个选中数字之和",
+      "action_copy": "复制求和结果",
+      "copied_toast": "已复制求和结果: {sum}"
+    }
+  }
 }
