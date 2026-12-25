@@ -108,7 +108,7 @@ impl WoxPlugin for SelectionSumPlugin {
 
         let result = QueryResult::new(formatted)
             .with_subtitle(subtitle)
-            .with_icon(WoxImage::relative_path("images/app.png"))
+            .with_icon(WoxImage::relative_path("images/app.svg"))
             .with_actions(vec![action]);
 
         Ok(QueryResponse::from_results(vec![result]))

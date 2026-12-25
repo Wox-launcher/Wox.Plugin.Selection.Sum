@@ -11,7 +11,7 @@
   "Runtime": "WASM",
   "Website": "https://github.com/Wox-launcher/Wox.Plugin.Selection.Sum",
   "Entry": "wox_plugin_selection_sum.wasm",
-  "Icon": "relative:images/app.png",
+  "Icon": "relative:images/app.svg",
   "SupportedOS": [
     "windows",
     "linux",
